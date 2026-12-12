@@ -9,7 +9,7 @@ A consumer pre-swap check for the Superteam Earn **Long Tail: Consumer Apps with
 ## Live demo
 **Live app:** https://fakhryairdrop.github.io/cek-dulu/
 
-**Demo video:** VIDEO_URL_PLACEHOLDER
+**Demo video:** https://x.com/0xHumanID/status/2131576651888902520
 
 Try it: paste BONK's mint `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`, or tap a preset (BONK / WIF / USDC). Deep links work too: `?token=<mint>` auto-checks, `?demo=1` renders the labeled sample offline.
 
@@ -76,4 +76,4 @@ No framework, no build step, no backend, no keys in the browser.
 Built from scratch during the Long Tail hackathon (December 2026) for the Consumer Apps track. It is a different project from the author's Analytics-track dashboard: that one reads market rotation; this one is a consumer decision tool — paste an address, get a verdict.
 
 ## Demo video
-Watch the demo: VIDEO_URL_PLACEHOLDER (`DEMO-SCRIPT.md` has the narration script).
+Watch the demo: https://x.com/0xHumanID/status/2131576651888902520 (`DEMO-SCRIPT.md` has the narration script).

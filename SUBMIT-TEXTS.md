@@ -15,12 +15,12 @@ https://github.com/fakhryairdrop/cek-dulu
 
 ## Demo video link (isi setelah posting video ke X)
 ```
-VIDEO_URL_PLACEHOLDER
+https://x.com/0xHumanID/status/2131576651888902520
 ```
 
 ## Tweet Link (sama dengan link postingan video)
 ```
-VIDEO_URL_PLACEHOLDER
+https://x.com/0xHumanID/status/2131576651888902520
 ```
 
 ## Pitch / deskripsi proyek
