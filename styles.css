@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+:root{--bg:#fff8ec;--ink:#1d1a12;--muted:#6b6455;--card:#fff;--line:#eadfc8;--accent:#f59e0b;--accent-ink:#3a2703;--good:#15803d;--good-bg:#dcfce7;--mid:#b45309;--mid-bg:#fef3c7;--bad:#b91c1c;--bad-bg:#fee2e2}
+@media(prefers-color-scheme:dark){:root{--bg:#171410;--ink:#f5efe2;--muted:#b3a98f;--card:#221d16;--line:#3a3325;--good-bg:#12351f;--mid-bg:#3d2c08;--bad-bg:#3d1414}}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 40px}
+header{position:relative;text-align:center;padding:18px 0 8px}
+.logo{width:56px;height:56px;margin:0 auto 8px;border-radius:18px;background:var(--accent);color:#fff;font-size:32px;font-weight:800;display:grid;place-items:center}
+h1{margin:0;font-size:40px;letter-spacing:-.02em}
+.tag{color:var(--muted);margin:8px auto 0;max-width:480px;line-height:1.5}
+.lang{position:absolute;top:18px;right:0;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+.input-card label{font-weight:700;display:block;margin-bottom:8px}
+.row{display:flex;gap:8px}
+input{flex:1;min-width:0;padding:14px;border:2px solid var(--line);border-radius:12px;font-size:15px;background:var(--bg);color:var(--ink)}
+input:focus{outline:2px solid var(--accent)}
+#check{background:var(--accent);color:var(--accent-ink);border:0;border-radius:12px;padding:0 26px;font-size:17px;font-weight:800;cursor:pointer}
+#check:disabled{opacity:.55}
+.presets{margin-top:12px;color:var(--muted);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.presets button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}
+.hint{color:var(--muted);font-size:13px;margin:12px 0 0}
+.status{min-height:20px;margin:8px 0 0;font-size:14px}
+.status.err{color:var(--bad);font-weight:600}
+.hidden{display:none!important}
+.verdict{margin-top:16px;border-radius:18px;padding:22px;text-align:center}
+.verdict .big{font-size:34px;font-weight:900;letter-spacing:-.01em}
+.verdict .sub{margin-top:6px;line-height:1.5}
+.verdict.good{background:var(--good-bg);color:var(--good)}
+.verdict.mid{background:var(--mid-bg);color:var(--mid)}
+.verdict.bad{background:var(--bad-bg);color:var(--bad)}
+.token-card{display:flex;gap:14px;align-items:center}
+.token-card img{width:52px;height:52px;border-radius:50%}
+.token-card h2{margin:0;font-size:22px}
+.meta{margin:2px 0;color:var(--muted)}
+.mono{margin:2px 0;font-family:ui-monospace,monospace;font-size:11px;word-break:break-all;color:var(--muted)}
+.badge{margin-left:auto;flex:none;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--good-bg);color:var(--good)}
+.badge.sample{background:var(--mid-bg);color:var(--mid)}
+.signals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.signal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.signal .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.dot.good{background:var(--good)}.dot.mid{background:var(--accent)}.dot.bad{background:var(--bad)}.dot.unknown{background:var(--muted)}
+.signal .label{font-size:13px;color:var(--muted);font-weight:600}
+.signal .value{font-size:19px;font-weight:800;margin:4px 0 2px}
+.signal .note{font-size:13px;color:var(--muted);line-height:1.45}
+h3{margin:0 0 10px}
+#reasons,#how-list{margin:0;padding-left:20px;line-height:1.65}
+.summary-en{color:var(--muted);font-size:14px;line-height:1.55;border-top:1px dashed var(--line);padding-top:12px}
+.copy{margin-top:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:9px 16px;font-weight:700;cursor:pointer}
+.warn{color:var(--mid);font-size:13px;line-height:1.55}
+footer{text-align:center;color:var(--muted);font-size:13px;line-height:1.6;margin-top:28px}
+footer a{color:inherit;font-weight:700}
+@media(max-width:430px){.signals{grid-template-columns:1fr}.verdict .big{font-size:28px}h1{font-size:34px}}

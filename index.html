@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cek Dulu — cek token Solana sebelum swap</title>
+<meta name="description" content="Tempel alamat token Solana, dapat verdict sederhana AMAN DIPANTAU / HATI-HATI / SKIP sebelum kamu swap. Tanpa connect wallet.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="logo">✓</div>
+    <h1>Cek Dulu</h1>
+    <p class="tag" id="tagline">Sebelum swap, cek dulu. Tempel alamat token Solana, kami jawab sederhana: aman dipantau, hati-hati, atau skip.</p>
+    <button id="lang" class="lang" type="button">EN</button>
+  </header>
+
+  <section class="card input-card">
+    <label for="addr" id="addr-label">Alamat token (mint address)</label>
+    <div class="row">
+      <input id="addr" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+             placeholder="mis. DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">
+      <button id="check" type="button">Cek</button>
+    </div>
+    <div class="presets">
+      <span id="try-label">Coba contoh:</span>
+      <button type="button" data-preset="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+      <button type="button" data-preset="EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</button>
+      <button type="button" data-preset="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+    </div>
+    <p class="hint" id="hint">Tanpa connect wallet, tanpa tanda tangan, tanpa dana. Hanya membaca data publik.</p>
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <section id="result" class="hidden">
+    <div id="verdict" class="verdict"></div>
+    <div class="card token-card">
+      <img id="token-img" alt="" class="hidden">
+      <div>
+        <h2 id="token-name">—</h2>
+        <p id="token-meta" class="meta"></p>
+        <p id="token-addr" class="mono"></p>
+      </div>
+      <span id="data-badge" class="badge live">data live</span>
+    </div>
+    <div id="signals" class="signals"></div>
+    <div class="card">
+      <h3 id="why-title">Kenapa verdict ini?</h3>
+      <ul id="reasons"></ul>
+      <p id="summary-en" class="summary-en"></p>
+      <button id="copy" type="button" class="copy">Salin ringkasan</button>
+    </div>
+  </section>
+
+  <section class="card how">
+    <h3 id="how-title">Yang kami periksa</h3>
+    <ul id="how-list"></ul>
+    <p class="warn" id="warn">Verdict ini bantuan membaca risiko, bukan saran keuangan dan bukan jaminan token aman. Token bisa rug dengan cara yang tidak terlihat dari data ini.</p>
+  </section>
+
+  <footer>
+    <p>Market &amp; onchain pool data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a>
+       (incl. GeckoTerminal, CoinGecko's onchain product) · Authority &amp; supply read live from Solana RPC.</p>
+    <p>Cek Dulu — built for Superteam Earn Long Tail: Consumer Apps. Open source, no wallet needed.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
